@@ -1,0 +1,23 @@
+{
+  "personal": {
+    "full_name": "Your Name",
+    "email": "your_email@gmail.com",
+    "phone": "(555) 000-0000",
+    "city": "Tampa",
+    "state": "FL"
+  },
+  "work_authorization": {
+    "authorized_to_work_in_us": true,
+    "require_visa_sponsorship": false
+  },
+  "compensation": {
+    "desired_salary": "85000"
+  },
+  "eeo": {
+    "veteran_status": "I am not a protected veteran",
+    "disability_status": "No, I don't have a disability"
+  },
+  "screening_questions": {
+    "certifications": ["CompTIA Security+"]
+  }
+}

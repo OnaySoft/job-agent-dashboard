@@ -1,0 +1,21 @@
+# Credentials — asla commit'leme
+.env
+
+# Kişisel veri
+data/cv.pdf
+data/cv.txt
+data/profile.json
+data/cv_data.json
+
+# Veritabanı
+data/jobs.db
+
+# Loglar
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
